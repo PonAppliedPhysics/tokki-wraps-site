@@ -41,6 +41,7 @@ nav ul a:hover:after{width:100%}
 
 /* hero */
 .hero{position:relative;min-height:88vh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:4vw;padding:6vh 6vw 10vh;overflow:hidden}
+.hero>div{position:relative;z-index:1}
 .hero h1{font-family:'Rubik Dirt',cursive;font-weight:400;color:var(--plum);font-size:clamp(3.4rem,9vw,7.5rem);line-height:.9;letter-spacing:.01em}
 .swash{display:block;width:min(260px,50%);height:16px;margin:10px 0 0 38%}
 .name{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.6vw,2.8rem);color:var(--plum-d);font-weight:600;margin-top:8px}
@@ -60,7 +61,7 @@ nav ul a:hover:after{width:100%}
 .pol:nth-child(3){left:22%;bottom:0;transform:rotate(-2deg);z-index:3}
 .tape{position:absolute;top:-12px;left:50%;width:80px;height:24px;margin-left:-40px;background:rgba(243,166,200,.6);transform:rotate(-3deg)}
 .doodle{position:absolute;pointer-events:none}
-.waves{position:absolute;opacity:.5;pointer-events:none}
+.waves{position:absolute;z-index:0;opacity:.2;pointer-events:none}
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:4vh}.stack{height:440px}}
 
 /* sections */
@@ -194,8 +195,8 @@ nav{position:sticky;z-index:50}
 </nav>
 
 <header class="hero" id="top">
-  <svg class="waves" style="top:-40px;right:30%;width:620px;height:310px;transform:rotate(25deg)"><use href="#wave"/></svg>
-  <svg class="waves" style="bottom:-60px;left:-80px;width:560px;height:280px;transform:rotate(-15deg)"><use href="#wave"/></svg>
+  <svg class="waves" aria-hidden="true" style="top:-40px;right:30%;width:620px;height:310px;transform:rotate(25deg)"><use href="#wave"/></svg>
+  <svg class="waves" aria-hidden="true" style="bottom:-60px;left:-80px;width:560px;height:280px;transform:rotate(-15deg)"><use href="#wave"/></svg>
   <div>
     <svg class="doodle float" style="width:64px;height:64px;fill:var(--ink);margin:0 0 -10px 10px"><use href="#star"/></svg>
     <svg class="doodle float" style="width:40px;height:40px;fill:var(--ink);position:relative;left:-6px;top:10px;animation-delay:1s"><use href="#star"/></svg>
